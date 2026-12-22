@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F1F3F6"/>
+  <ellipse cx="200" cy="348" rx="112" ry="12" fill="#CBD5E1" opacity="0.45"/>
+  <!-- Trousers behind blazer -->
+  <path d="M160 196 L240 196 L252 338 L210 338 L200 246 L190 338 L148 338 Z" fill="#1F242D" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Tailored Suit Jacket -->
+  <path d="M148 70 L252 70 L278 112 L294 214 L264 218 L248 148 L250 236 L150 236 L152 148 L136 218 L106 214 L122 112 Z" fill="#2A303C" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner Ivory Shirt V -->
+  <path d="M174 70 L200 156 L226 70 Z" fill="#F8FAFC"/>
+  <!-- Lapels -->
+  <path d="M164 70 L200 156 L158 134 L150 96 Z" fill="#3B4252" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M236 70 L200 156 L242 134 L250 96 Z" fill="#3B4252" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Rose Button Accent -->
+  <circle cx="200" cy="176" r="5" fill="#E11D48"/>
+  <circle cx="200" cy="204" r="4" fill="#94A3B8"/>
+</svg>

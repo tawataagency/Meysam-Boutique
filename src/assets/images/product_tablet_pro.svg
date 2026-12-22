@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="492" rx="195" ry="22" fill="#0F172A" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="tabScreen" x1="115" y1="130" x2="485" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="tabFrame" x1="100" y1="120" x2="500" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <!-- Tablet Body -->
+  <rect x="86" y="130" width="428" height="314" rx="28" fill="url(#tabFrame)"/>
+  <rect x="96" y="140" width="408" height="294" rx="20" fill="#020617"/>
+  <!-- OLED Display -->
+  <rect x="110" y="154" width="380" height="266" rx="12" fill="url(#tabScreen)"/>
+  <!-- Abstract Minimal Wallpaper Shapes -->
+  <circle cx="380" cy="245" r="95" fill="#38BDF8" fill-opacity="0.22"/>
+  <circle cx="220" cy="330" r="110" fill="#2563EB" fill-opacity="0.28"/>
+  <!-- Camera dot -->
+  <circle cx="300" cy="147" r="3" fill="#475569"/>
+  <!-- Stylus Pen -->
+  <g transform="translate(135, 456)">
+    <rect x="0" y="0" width="310" height="16" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5"/>
+    <path d="M310 3L334 8L310 13V3Z" fill="#334155"/>
+    <rect x="44" y="4" width="42" height="8" rx="4" fill="#2563EB"/>
+  </g>
+</svg>

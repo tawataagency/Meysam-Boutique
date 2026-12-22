@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F1F3F6"/>
+  <ellipse cx="200" cy="346" rx="108" ry="14" fill="#CBD5E1" opacity="0.45"/>
+  <!-- Trench Coat Body -->
+  <path d="M148 76 L252 76 L278 130 L306 250 L276 256 L256 176 L268 334 L132 334 L144 176 L124 256 L94 250 L122 130 Z" fill="#C9B29B" stroke="#8E755E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner shadow fold -->
+  <path d="M200 76 L200 334" stroke="#8E755E" stroke-width="2" opacity="0.5"/>
+  <!-- Lapels -->
+  <path d="M158 76 L200 172 L152 150 L142 104 Z" fill="#D8C3AD" stroke="#8E755E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M242 76 L200 172 L248 150 L258 104 Z" fill="#D8C3AD" stroke="#8E755E" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Waist Belt -->
+  <rect x="136" y="196" width="128" height="18" rx="4" fill="#B59B82" stroke="#8E755E" stroke-width="2"/>
+  <rect x="184" y="193" width="22" height="24" rx="4" fill="none" stroke="#5C4938" stroke-width="3"/>
+  <path d="M198 214 L184 268 L200 264 L212 214 Z" fill="#B59B82" stroke="#8E755E" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Buttons -->
+  <circle cx="176" cy="176" r="4" fill="#5C4938"/>
+  <circle cx="224" cy="176" r="4" fill="#5C4938"/>
+  <circle cx="176" cy="242" r="4" fill="#5C4938"/>
+  <circle cx="224" cy="242" r="4" fill="#5C4938"/>
+  <!-- Cuffs -->
+  <rect x="94" y="236" width="28" height="8" rx="2" transform="rotate(-12 94 236)" fill="#B59B82"/>
+  <rect x="278" y="230" width="28" height="8" rx="2" transform="rotate(12 278 230)" fill="#B59B82"/>
+</svg>

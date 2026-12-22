@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="480" rx="180" ry="26" fill="#0F172A" fill-opacity="0.1"/>
+  <defs>
+    <linearGradient id="standMetal" x1="160" y1="140" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="padDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <!-- Base Pad -->
+  <rect x="150" y="422" width="300" height="44" rx="22" fill="url(#padDark)" stroke="#64748B" stroke-width="2"/>
+  <ellipse cx="222" cy="422" rx="46" ry="10" fill="#334155"/>
+  <!-- Vertical Aluminum Stem -->
+  <path d="M276 422L294 218H332L314 422H276Z" fill="url(#standMetal)"/>
+  <!-- Watch Arm -->
+  <path d="M322 252H412C424 252 432 260 432 272C432 284 424 292 412 292H318L322 252Z" fill="url(#standMetal)"/>
+  <circle cx="404" cy="272" r="24" fill="#0F172A" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="404" cy="272" r="11" stroke="#38BDF8" stroke-width="2"/>
+  <!-- Main Magnetic Phone Puck -->
+  <g transform="rotate(-14 282 195)">
+    <rect x="210" y="122" width="144" height="144" rx="72" fill="url(#padDark)" stroke="#CBD5E1" stroke-width="5"/>
+    <circle cx="282" cy="194" r="44" stroke="#E2E8F0" stroke-width="5" stroke-opacity="0.8"/>
+    <circle cx="282" cy="194" r="14" fill="#2563EB"/>
+  </g>
+</svg>

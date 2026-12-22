@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F1F3F6"/>
+  <ellipse cx="200" cy="330" rx="108" ry="12" fill="#CBD5E1" opacity="0.45"/>
+  <!-- Draped Silk Scarf / Shawl -->
+  <path d="M126 92 C164 66, 236 66, 274 92 L292 152 C270 184, 210 174, 186 206 C168 230, 178 286, 152 322 L92 310 C118 266, 102 206, 126 152 Z" fill="#E1B7BF" stroke="#B87D89" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M210 120 C244 128, 276 152, 286 198 C296 244, 284 288, 302 318 L244 326 C230 286, 236 234, 210 198 C194 176, 186 154, 198 134 Z" fill="#D49AA5" stroke="#B87D89" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Subtle Silk Sheen Curves -->
+  <path d="M148 112 Q200 132 248 112" stroke="#F8E7EA" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+  <path d="M132 212 Q154 242 128 296" stroke="#F8E7EA" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M250 202 Q264 246 270 298" stroke="#F8E7EA" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <!-- Decorative Border Line -->
+  <path d="M98 302 L150 314 M246 318 L298 310" stroke="#9D5A68" stroke-width="2.5" stroke-dasharray="6 4"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="500" rx="135" ry="20" fill="#0F172A" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="caseShell" x1="175" y1="80" x2="425" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="aramidWeave" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0L6 6M6 6L12 0M0 6L6 12M6 12L12 6" stroke="#475569" stroke-opacity="0.24" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- Case Outer Body -->
+  <rect x="172" y="86" width="256" height="410" rx="46" fill="url(#caseShell)" stroke="#475569" stroke-width="3"/>
+  <rect x="182" y="96" width="236" height="390" rx="38" fill="url(#aramidWeave)"/>
+  <!-- Camera Cutout Bezel -->
+  <rect x="196" y="112" width="112" height="112" rx="26" fill="#020617" stroke="#64748B" stroke-width="3"/>
+  <rect x="206" y="122" width="92" height="92" rx="20" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <!-- MagSafe Ring -->
+  <circle cx="300" cy="316" r="64" stroke="#E2E8F0" stroke-opacity="0.78" stroke-width="12"/>
+  <circle cx="300" cy="316" r="64" stroke="#2563EB" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="294" y="394" width="12" height="36" rx="6" fill="#E2E8F0" fill-opacity="0.78"/>
+  <!-- Side Tactile Buttons -->
+  <rect x="167" y="176" width="6" height="38" rx="3" fill="#64748B"/>
+  <rect x="167" y="226" width="6" height="38" rx="3" fill="#64748B"/>
+  <rect x="427" y="196" width="6" height="54" rx="3" fill="#2563EB"/>
+</svg>

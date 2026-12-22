@@ -1,0 +1,8 @@
+{
+  "name": "بوتیک میثم",
+  "description": "پیش‌نمایش فروشگاه اینترنتی بوتیک میثم — فروش تکی و عمده انواع پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
